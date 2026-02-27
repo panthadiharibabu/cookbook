@@ -1,0 +1,10 @@
+const CHUNK_PUBLIC_PATH = "server/app/api/documents/route.js";
+const runtime = require("../../../chunks/[turbopack]_runtime.js");
+runtime.loadChunk("server/chunks/node_modules_next_3017b569._.js");
+runtime.loadChunk("server/chunks/node_modules_@markdoc_markdoc_dist_index_mjs_e90a2518._.js");
+runtime.loadChunk("server/chunks/node_modules_esprima_dist_esprima_5db28383.js");
+runtime.loadChunk("server/chunks/node_modules_4ef59ca0._.js");
+runtime.loadChunk("server/chunks/[root-of-the-server]__deddd410._.js");
+runtime.getOrInstantiateRuntimeModule("[project]/.next-internal/server/app/api/documents/route/actions.js [app-rsc] (server actions loader, ecmascript)", CHUNK_PUBLIC_PATH);
+runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/documents/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)", CHUNK_PUBLIC_PATH);
+module.exports = runtime.getOrInstantiateRuntimeModule("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/documents/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)", CHUNK_PUBLIC_PATH).exports;
